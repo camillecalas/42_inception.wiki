@@ -7,7 +7,6 @@ Nginx is a web server that can also be used as a reverse proxy, load balancer, m
 
 
 First, update the package lists:
-
 ```sudo apt update -y```
 
 Then install Nginx:
