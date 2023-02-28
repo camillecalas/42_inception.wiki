@@ -5,5 +5,5 @@ Nginx is a web server that can also be used as a reverse proxy, load balancer, m
 
 First, add the repository and update the package lists:
 
-```sudo add-apt-repository ppa:ondrej/nginx -y```
-```sudo apt update```
+```sudo add-apt-repository ppa:ondrej/nginx -y
+sudo apt update```
